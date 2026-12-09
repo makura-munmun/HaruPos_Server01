@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "revision": "8ff0ea59-7a53-468b-a278-e2fb296c5a22",
+  "revision": "cb43714f-3f70-4bc2-b1dc-34588bfa2d07",
   "slots": [
     {
       "slot": 0,
       "active": true,
-      "title": "テスト見出し01",
+      "title": "テスト見出し01（編集確認）",
       "body": "テスト本文01"
     },
     {
