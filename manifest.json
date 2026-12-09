@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "revision": "demo",
+  "revision": "8ff0ea59-7a53-468b-a278-e2fb296c5a22",
   "slots": [
     {
       "slot": 0,
       "active": true,
-      "title": "写真展示",
-      "body": "ワールドで撮った写真を募集しています。"
+      "title": "テスト見出し01",
+      "body": "テスト本文01"
     },
     {
       "slot": 1,
-      "active": true,
-      "title": "交流会のお知らせ",
-      "body": "土曜日に集まりましょう。\nこの文章はサンプルです。"
+      "active": false,
+      "title": "",
+      "body": ""
     },
     {
       "slot": 2,
