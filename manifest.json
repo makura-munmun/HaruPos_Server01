@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "c04a5b64-af88-495e-aebb-1c8479526a06",
+  "revision": "af1afb03-f051-486a-8130-2427d322f9ef",
   "slots": [
     {
       "slot": 0,
@@ -11,24 +11,27 @@
     },
     {
       "slot": 1,
-      "active": false,
-      "title": "",
-      "body": "",
-      "groupId": ""
+      "active": true,
+      "title": "テスト投稿 01",
+      "body": "見出し選択・スライド切替の確認用データ 1 / 25",
+      "groupId": "",
+      "testFixture": "HaruPos25"
     },
     {
       "slot": 2,
-      "active": false,
-      "title": "",
-      "body": "",
-      "groupId": ""
+      "active": true,
+      "title": "テスト投稿 02",
+      "body": "見出し選択・スライド切替の確認用データ 2 / 25",
+      "groupId": "",
+      "testFixture": "HaruPos25"
     },
     {
       "slot": 3,
-      "active": false,
-      "title": "",
-      "body": "",
-      "groupId": ""
+      "active": true,
+      "title": "テスト投稿 03",
+      "body": "見出し選択・スライド切替の確認用データ 3 / 25",
+      "groupId": "",
+      "testFixture": "HaruPos25"
     }
   ]
 }
