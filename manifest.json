@@ -1,30 +1,34 @@
 {
   "version": 1,
-  "revision": "9b24fdc2-143b-44f3-8c23-c2d97b9f6a14",
+  "revision": "5d7d0079-5b1f-4364-b900-5040587d3923",
   "slots": [
     {
       "slot": 0,
       "active": true,
       "title": "テスト見出し02",
-      "body": "テスト本文02"
+      "body": "テスト本文02",
+      "groupId": ""
     },
     {
       "slot": 1,
       "active": false,
       "title": "",
-      "body": ""
+      "body": "",
+      "groupId": ""
     },
     {
       "slot": 2,
       "active": false,
       "title": "",
-      "body": ""
+      "body": "",
+      "groupId": ""
     },
     {
       "slot": 3,
       "active": false,
       "title": "",
-      "body": ""
+      "body": "",
+      "groupId": ""
     }
   ]
 }
