@@ -1,35 +1,36 @@
 {
   "version": 1,
-  "revision": "af1afb03-f051-486a-8130-2427d322f9ef",
+  "revision": "f416c1d6-1a93-4c1b-acf1-ef8cc8194b08",
   "slots": [
     {
       "slot": 0,
       "active": true,
-      "title": "midasi",
-      "body": "honnbunn",
-      "groupId": "grp_c7cd7933-64e6-46b1-b78b-a43f79309b69"
+      "title": "テスト投稿 25",
+      "body": "見出し選択・スライド切替の確認用データ 25 / 25",
+      "groupId": "",
+      "testFixture": "HaruPos25"
     },
     {
       "slot": 1,
       "active": true,
-      "title": "テスト投稿 01",
-      "body": "見出し選択・スライド切替の確認用データ 1 / 25",
+      "title": "テスト投稿 24",
+      "body": "見出し選択・スライド切替の確認用データ 24 / 25",
       "groupId": "",
       "testFixture": "HaruPos25"
     },
     {
       "slot": 2,
       "active": true,
-      "title": "テスト投稿 02",
-      "body": "見出し選択・スライド切替の確認用データ 2 / 25",
+      "title": "テスト投稿 23",
+      "body": "見出し選択・スライド切替の確認用データ 23 / 25",
       "groupId": "",
       "testFixture": "HaruPos25"
     },
     {
       "slot": 3,
       "active": true,
-      "title": "テスト投稿 03",
-      "body": "見出し選択・スライド切替の確認用データ 3 / 25",
+      "title": "テスト投稿 22",
+      "body": "見出し選択・スライド切替の確認用データ 22 / 25",
       "groupId": "",
       "testFixture": "HaruPos25"
     }
