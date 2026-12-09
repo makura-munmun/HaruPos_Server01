@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "revision": "5d7d0079-5b1f-4364-b900-5040587d3923",
+  "revision": "c04a5b64-af88-495e-aebb-1c8479526a06",
   "slots": [
     {
       "slot": 0,
       "active": true,
-      "title": "テスト見出し02",
-      "body": "テスト本文02",
-      "groupId": ""
+      "title": "midasi",
+      "body": "honnbunn",
+      "groupId": "grp_c7cd7933-64e6-46b1-b78b-a43f79309b69"
     },
     {
       "slot": 1,
