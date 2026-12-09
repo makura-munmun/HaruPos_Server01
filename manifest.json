@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "revision": "cb43714f-3f70-4bc2-b1dc-34588bfa2d07",
+  "revision": "1f11f7d7-17b8-4e2d-b1a6-f493374a9ea7",
   "slots": [
     {
       "slot": 0,
       "active": true,
-      "title": "テスト見出し01（編集確認）",
-      "body": "テスト本文01"
+      "title": "JPEG連携テスト02",
+      "body": "JPEGのPNG変換と、同じアカウントでは最新の新規投稿だけが掲載されることを確認するための架空投稿です。"
     },
     {
       "slot": 1,
