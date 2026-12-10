@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "revision": "ab332a132bdf4cc08930c3e2cce42274",
+  "revision": "2ec526e220a34f389cf9e13f2d5d1830",
   "slots": [
     {
       "slot": 0,
       "active": true,
-      "title": "削除テスト01",
-      "body": "削除本文01",
-      "groupId": ""
-    },
-    {
-      "slot": 1,
-      "active": true,
       "title": "テスト見出し03",
       "body": "テスト本文03",
       "groupId": "grp_c7cd7933-64e6-46b1-b78b-a43f79309b69"
+    },
+    {
+      "slot": 1,
+      "active": false,
+      "title": "",
+      "body": "",
+      "groupId": ""
     },
     {
       "slot": 2,
