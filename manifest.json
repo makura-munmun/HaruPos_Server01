@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "456ffcfc8f5d4247a01daef69295a7ea",
+  "revision": "6623dd98cbb74d468c83a0fc9fb25bb9",
   "slots": [
     {
       "slot": 0,
@@ -17,20 +17,18 @@
       "groupId": "grp_c7cd7933-64e6-46b1-b78b-a43f79309b69"
     },
     {
-      "active": true,
-      "title": "保持テスト01・最大文字数の見出し表示確認用です。・最大文字",
-      "body": "保持テスト01です。\n本文の2行目です。\n\n空行の後の文章です。\n最大文字数でポスター表示と切り替えを確認します。最大文字数でポスター表示と切り替えを確認します。最大文字数でポスター表示と切り替えを確認します。最大文字数でポスター表示と切り",
-      "groupId": "",
-      "testFixture": "Persistent40",
-      "slot": 2
+      "slot": 2,
+      "active": false,
+      "title": "",
+      "body": "",
+      "groupId": ""
     },
     {
-      "active": true,
-      "title": "保持テスト02・最大文字数の見出し表示確認用です。・最大文字",
-      "body": "保持テスト02です。\n本文の2行目です。\n\n空行の後の文章です。\n最大文字数でポスター表示と切り替えを確認します。最大文字数でポスター表示と切り替えを確認します。最大文字数でポスター表示と切り替えを確認します。最大文字数でポスター表示と切り",
-      "groupId": "",
-      "testFixture": "Persistent40",
-      "slot": 3
+      "slot": 3,
+      "active": false,
+      "title": "",
+      "body": "",
+      "groupId": ""
     }
   ]
 }
