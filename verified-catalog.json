@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "revision": "711f46d874a941fa99a8920f7b747927",
+  "revision": "ab332a132bdf4cc08930c3e2cce42274",
   "stamp": "HPV4",
   "tileWidth": 384,
   "tileHeight": 512,
@@ -12,16 +12,16 @@
     {
       "slot": 0,
       "active": true,
-      "title": "テスト見出し03",
-      "body": "テスト本文03",
-      "groupId": "grp_c7cd7933-64e6-46b1-b78b-a43f79309b69"
+      "title": "削除テスト01",
+      "body": "削除本文01",
+      "groupId": ""
     },
     {
       "slot": 1,
-      "active": false,
-      "title": "",
-      "body": "",
-      "groupId": ""
+      "active": true,
+      "title": "テスト見出し03",
+      "body": "テスト本文03",
+      "groupId": "grp_c7cd7933-64e6-46b1-b78b-a43f79309b69"
     },
     {
       "slot": 2,
